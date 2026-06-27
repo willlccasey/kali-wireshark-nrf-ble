@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Wireshark (nRF BLE Sniffer)
+Comment=Packet analyzer - use with nRF Sniffer dongle for deep BLE protocol inspection (install extcap/nrfutil for native interface)
+Exec=wireshark
+Icon=wireshark
+Terminal=false
+Type=Application
+Categories=Network;Security;
+StartupNotify=true
